@@ -25,12 +25,6 @@
     opened = true;
     if (typed) set('vip-nick', typed);
     send(typed === null ? '回訪' : '進場');
-    if (typed === null && !get('vip-notice')) {
-      const p = document.createElement('p');
-      p.className = 'vip-notice bar'; p.textContent = document.querySelector('.vip-notice')?.textContent || '';
-      document.getElementById('box').prepend(p);
-    }
-    set('vip-notice', '1');
   };
   new MutationObserver(onOpen).observe(document.body, { attributes: true, attributeFilter: ['class'] });
 
