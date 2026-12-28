@@ -28,7 +28,7 @@ header{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur
 nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{color:var(--cta)}header .btn{min-height:46px;padding:6px 20px;font-size:16px;border-radius:13px}@media(max-width:860px){nav{display:none}}
 </style>
 <div class="demo">網站試營運中，先讓你認識我。商品和預約還沒開放</div>
-<header><div class="in"><a class="logo" href="#top"><img src="pocket.webp" alt=""><span>Barbie Lin<small>企劃人的 AI 口袋</small></span></a><nav aria-label="主選單"><a href="#try">看成品</a><a href="#shop">指令包</a><a href="vip.html">EMBA VIP</a><a href="#read">實測筆記</a><a href="about.html">關於我</a></nav><a class="btn" href="#way">我怎麼做顧問</a></div></header>
+<header><div class="in"><a class="logo" href="#top"><img src="pocket.webp" alt=""><span>Barbie Lin<small>企劃人的 AI 口袋</small></span></a><nav aria-label="主選單"><a href="#try">看成品</a><a href="#shop">指令包</a><a href="emba-vip.html">EMBA VIP</a><a href="#read">實測筆記</a><a href="about.html">關於我</a></nav><a class="btn" href="#way">我怎麼做顧問</a></div></header>
 <main id="top"><style>
 .hero .in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:30px;align-items:center;padding-block:40px 70px}
 .hero h1{font-size:clamp(40px,5.6vw,70px);line-height:1.16;letter-spacing:-.01em}.hero .sub{font-size:20px;margin:22px 0 30px;max-width:24em}
@@ -95,7 +95,7 @@ nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:10p
 dialog{border:0;border-radius:26px;padding:0;width:min(440px,calc(100vw - 32px));color:var(--ink)}dialog::backdrop{background:#3A2A2Db3}.dl{padding:28px;display:grid;gap:16px}.dl .btn{width:100%}.dl .alt{background:var(--blush);color:var(--ink)}.row{display:flex;justify-content:space-between;gap:16px;border-block:1px solid var(--line);padding:12px 0}.x{justify-self:end;border:0;background:none;font-size:16px;min-height:44px;margin:-14px -8px -14px 0}.chat{background:var(--mint);border-radius:18px;padding:18px}.chat div{background:#fff;border-radius:4px 16px 16px 16px;padding:14px 16px}
 </style>
 <section class="end"><div class="in"><div><h2>想多認識我一點？</h2><a class="btn w" href="about.html">看我的完整故事</a></div><img src="pocket.webp" alt=""></div></section></main>
-<footer class="ft"><div class="in"><a class="logo" href="index.html" aria-label="Barbie Lin 首頁"><img src="pocket.webp" alt=""><span>Barbie Lin<small>企劃人的 AI 口袋</small></span></a><div class="fl"><a href="vip.html">EMBA VIP</a><a href="about.html">關於我</a><a href="mailto:barbielin945@gmail.com">barbielin945@gmail.com</a><a href="privacy.html">隱私權</a></div></div></footer>
+<footer class="ft"><div class="in"><a class="logo" href="index.html" aria-label="Barbie Lin 首頁"><img src="pocket.webp" alt=""><span>Barbie Lin<small>企劃人的 AI 口袋</small></span></a><div class="fl"><a href="emba-vip.html">EMBA VIP</a><a href="about.html">關於我</a><a href="mailto:barbielin945@gmail.com">barbielin945@gmail.com</a><a href="privacy.html">隱私權</a></div></div></footer>
 <dialog id="dlg" aria-labelledby="dt"><div class="dl" id="flow"></div></dialog>
 <script>{
 const $=s=>document.querySelector(s),bar=(n,w,v)=>`<div class="bar"><span>${n}</span><i style="width:${w}%"></i><span>${v}</span></div>`,m=a=>a.map(x=>`<p class="msg">${x}</p>`).join('');
