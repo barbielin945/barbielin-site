@@ -38,7 +38,9 @@
   let label = '', at = 0;
   document.addEventListener('click', e => {
     const b = e.target.closest?.('button,a,[role=button],summary');
-    if (b) { label = (b.getAttribute('aria-label') || b.textContent || '').trim().replace(/\s+/g, ' '); at = Date.now() }
+    if (b) { label = (b.getAttribute('aria-label') || b.textContent || '').trim().replace(/\s+/g, ' '); at = Date.now();
+      // 只寫「複製」的按鈕分不出是哪顆，加上所在區塊的標題
+      if (label.length <= 4) { const t = b.closest('article,li,section')?.querySelector('h2,h3,h4')?.textContent.trim(); if (t) label = t.slice(0, 40) + '：' + label } }
     const a = e.target.closest?.('a[download]');
     if (a) file(a);
   }, true);
