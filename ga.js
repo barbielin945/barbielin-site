@@ -7,6 +7,7 @@
   gtag('js', new Date());
   gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
   document.addEventListener('click', e => {
+    if (e.target.closest?.('a[href^="mailto:"]')) { gtag('event', 'contact_click'); return }
     const b = e.target.closest?.('button'); if (!b) return;
     const t = b.textContent.trim().replace(/\s+/g, ' '), act = /複製/.test(t) ? 'copy_click' : /下載/.test(t) ? 'download_click' : '';
     if (!act) return;
